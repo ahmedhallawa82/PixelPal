@@ -165,9 +165,17 @@ You need the file that matches your Mac. Not sure which one? See [Choose your do
 
 **[⬇ Download for Mac (Apple chip)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-apple-silicon.dmg)** → `PixelPal-mac-apple-silicon.dmg` (about 62 MB)
 
+![Pixel Pal on Mac, apple-silicon](docs/demo-mac-apple-silicon.gif)
+
+[▶ Watch the full video with voice-over (MP4)](docs/demo-mac-apple-silicon.mp4)
+
 ## Option B: Mac with Intel chip
 
 **[⬇ Download for Mac (Intel)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-intel.dmg)** → `PixelPal-mac-intel.dmg` (about 90 MB)
+
+![Pixel Pal on Mac, intel](docs/demo-mac-intel.gif)
+
+[▶ Watch the full video with voice-over (MP4)](docs/demo-mac-intel.mp4)
 
 ## Install (the same for both)
 
