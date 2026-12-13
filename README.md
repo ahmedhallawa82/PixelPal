@@ -154,6 +154,22 @@ Click a character to chat, double-click to make it jump, right-click for its men
 
 *على ويندوز كل المميزات شغّالة: المشي على شريط المهام، القعاد على النوافذ، الرقص مع الموسيقى، سرعة الكتابة، أيقونة tray، سحب الملفات وأحداث غطا اللابتوب.*
 
+## Arabic screens (right-to-left)
+### الواجهة بالعربي
+
+The whole studio flips to Arabic with right-to-left layout. These are real screenshots from Windows 11.
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="docs/img/ar/home.png" alt="Home in Arabic"><br><b>الرئيسية</b></td>
+<td width="50%" align="center"><img src="docs/img/ar/moods.png" alt="Moods in Arabic"><br><b>المودات</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/img/ar/games.png" alt="Games in Arabic"><br><b>الألعاب</b></td>
+<td width="50%" align="center"><img src="docs/img/ar/dark_home.png" alt="Dark mode in Arabic"><br><b>الوضع الغامق</b></td>
+</tr>
+</table>
+
 ## Update, uninstall and your data
 
 | | |
