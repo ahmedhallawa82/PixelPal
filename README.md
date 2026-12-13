@@ -46,7 +46,7 @@ Free · no account needed · no admin rights needed on Windows. All files are al
 
 <img src="docs/demo.gif" alt="Pixel Pal tour" width="85%">
 
-**[▶ Watch the full tour with voice-over (MP4)](docs/demo.mp4)**
+**[▶ Watch the full tour with voice-over (MP4)](docs/demo.mp4)** · recorded on Windows 11
 
 </div>
 
