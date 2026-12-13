@@ -31,76 +31,74 @@ Free · no account needed · no admin rights needed on Windows. All files are al
 **Not sure which Mac you have?** Click the Apple menu → **About This Mac**. If it says **Chip: Apple …** choose *Apple chip*. If it says **Processor: Intel** choose *Intel*.
 *مش عارف نوع الماك؟ قايمة Apple ← About This Mac. لو مكتوب Chip: Apple اختار Apple chip، ولو Processor: Intel اختار Intel.*
 
-**Contents:** [Part 1: About Pixel Pal](#part-1-about-pixel-pal) · [Part 2: Windows](#part-2-windows) · [Part 3: Mac](#part-3-mac) · [FAQ](#faq) · [License](#license)
+<div align="center">
+
+**Jump to:** [Part 1: About Pixel Pal](#part-1-about-pixel-pal) · [Part 2: Windows](#part-2-windows) · [Part 3: Mac](#part-3-mac) · [FAQ](#faq) · [License](#license)
+
+</div>
 
 ---
 
 # Part 1: About Pixel Pal
 ### جزء 1: تعريف بالبرنامج
 
-![Pixel Pal tour](docs/demo.gif)
+<div align="center">
 
-[▶ Watch the video with voice-over (MP4)](docs/demo.mp4)
+<img src="docs/demo.gif" alt="Pixel Pal tour" width="85%">
 
-Pixel Pal puts small pixel-art people on your desktop. They walk along the taskbar (Windows) or above the Dock (Mac), react to what you are doing, talk to you, remind you of things and play games. A studio window lets you design them, read your day and change every setting. It is free for personal use.
+**[▶ Watch the full tour with voice-over (MP4)](docs/demo.mp4)**
+
+</div>
+
+Pixel Pal puts small pixel-art people on your desktop. They walk along the taskbar (Windows) or above the Dock (Mac), react to what you are doing, talk to you, remind you of things and play games. A studio window lets you design them, read your day and change every setting. Free for personal use.
 *البرنامج بيحط شخصيات بكسل صغيرة على سطح مكتبك: بتتمشى، بتتفاعل مع اللي بتعمله، بتتكلم معاك، بتفكّرك بمواعيدك وبتلعب معاك. وفيه نافذة تصمّم منها الشخصيات وتظبط كل حاجة.*
 
-## What you can do
+## How the project works
+### البرنامج شغال إزاي
 
-| | |
-|---|---|
-| **Characters** | Make as many as you like. Change hair, beard, clothes, accessories, shoes and age. **Undo / Redo** if you click by mistake. |
-| **Gallery** | 200 ready-made characters. Add one with a click. |
-| **Moods** | Characters react to working, studying, coding, gaming, music, late nights and more. |
-| **Chat** | They answer in Egyptian Arabic or English (147+ topics) and you can teach them new replies. |
-| **Reminders** | Water, stretch, eye rest, prayer times, Pomodoro, your own reminders. |
-| **Calendar** | Gregorian and Hijri dates, holidays, your events and a birthday surprise. |
-| **Games** | Quizzes and mini-games with scores and badges. |
-| **Models (optional)** | Paste one API key (Gemini, Claude, OpenAI, OpenRouter, Groq, xAI, DeepSeek or a local server) to see the model, tokens and cost. |
-| **Look** | Light and dark themes, Arabic (right-to-left) and English screens. |
+| 1. Characters | 2. Studio window | 3. Your data |
+|---|---|---|
+| Small always-on-top pixel people live on your desktop. They walk, sit, jump, sleep and talk in speech bubbles. | A separate window where you edit characters, open the gallery, set reminders, play games and change settings. | Everything is saved on your own computer, with daily backups. Nothing is uploaded. Internet is used only for weather, Wikipedia answers and the optional AI model. |
+| *شخصيات فوق سطح المكتب بتتحرك وتتكلم.* | *نافذة التحكم: تعديل الشخصيات والمعرض والتذكيرات والألعاب والإعدادات.* | *كل حاجة محفوظة على جهازك مع نسخ احتياطية يومية.* |
 
-*الشخصيات، معرض 200 شخصية، المزاج، الشات بالمصري، التذكيرات، التقويم الهجري، الألعاب، صفحة الموديلز (اختياري)، ووضع فاتح وداكن.*
+Built with Python and tkinter, packaged as a normal installer for Windows and as a `.dmg` app for Mac. One code base, two platforms. Desktop-only features (music and typing detection, sitting on windows, tray icon) are Windows only; see the [Mac table](#what-works-on-mac-and-what-does-not).
+*مكتوب بـ Python وtkinter، ومتغلّف كبرنامج تثبيت للويندوز وكتطبيق .dmg للماك.*
 
-## Screenshots
-The studio window is the same on Windows and Mac. Switch language with the **عربي / English** button at the top.
-*النافذة واحدة على ويندوز وماك، وزرار اللغة فوق.*
+## Features
+### المميزات
 
-**Home.** Your characters, what they think you are doing, and quick actions.
+<table>
+<tr>
+<td width="50%" align="center"><img src="docs/img/home.png" alt="Home"><br><b>Home</b><br>Your characters, what they think you are doing, quick actions.</td>
+<td width="50%" align="center"><img src="docs/img/chars.png" alt="Characters"><br><b>Character editor</b><br>Hair, beard, clothes, accessories, shoes, age. Undo / Redo.</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/img/chars_gallery.png" alt="Gallery"><br><b>Gallery of 200 characters</b><br>Add any of them with one click.</td>
+<td width="50%" align="center"><img src="docs/img/moods.png" alt="Moods"><br><b>Moods</b><br>They react to working, studying, coding, gaming and late nights. Only the <i>number</i> of key presses is used, never which keys.</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/img/rem.png" alt="Reminders"><br><b>Reminders</b><br>Water, stretch, eye rest, prayer times, Pomodoro and your own.</td>
+<td width="50%" align="center"><img src="docs/img/cal.png" alt="Calendar"><br><b>Calendar</b><br>Gregorian and Hijri dates, holidays, your events and a birthday surprise.</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/img/games.png" alt="Games"><br><b>Games</b><br>Quizzes and mini-games with scores and badges.</td>
+<td width="50%" align="center"><img src="docs/img/models.png" alt="Models"><br><b>Models (optional AI)</b><br>Add one API key (Gemini, Claude, OpenAI, OpenRouter, Groq, xAI, DeepSeek or a local server) to see model, tokens and cost.</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/img/settings.png" alt="Settings"><br><b>Settings</b><br>Language, startup, backups, About.</td>
+<td width="50%" align="center"><img src="docs/img/dark_home.png" alt="Dark mode"><br><b>Light and dark themes</b><br>Arabic (right-to-left) and English screens.</td>
+</tr>
+</table>
 
-![Home](docs/img/home.png)
+*شخصيات قابلة للتعديل، معرض 200 شخصية، مزاج بيتغير حسب شغلك، شات بالمصري والإنجليزي، تذكيرات، تقويم هجري، ألعاب، صفحة موديلز اختيارية، ووضع فاتح وداكن.*
 
-**Characters.** Edit your own character, save outfits, undo and redo.
-
-![Characters](docs/img/chars.png)
-
-**Gallery.** 200 ready-made characters.
-
-![Gallery](docs/img/chars_gallery.png)
-
-**Moods.** Characters react to what you do. Only the *number* of key presses is used, never which keys.
-
-![Moods](docs/img/moods.png)
-
-**Reminders, Calendar and Games.**
-
-![Reminders](docs/img/rem.png)
-![Calendar](docs/img/cal.png)
-![Games](docs/img/games.png)
-
-**Models (optional AI).**
-
-![Models](docs/img/models.png)
-
-**Settings** and **dark mode.**
-
-![Settings](docs/img/settings.png)
-![Dark mode](docs/img/dark_home.png)
+Chat answers come in Egyptian Arabic or English (147+ topics) and you can teach the characters new replies. Switch language any time with the **عربي / English** button.
 
 ## Keyboard and mouse
 
 | Keys | Action |
 |---|---|
-| `Ctrl+Alt+P` | Hide or show the characters from anywhere |
+| `Ctrl+Alt+P` | Hide or show the characters from anywhere (Windows) |
 | `Ctrl+Z` / `Ctrl+Y` | Undo / Redo in the character editor |
 
 Click a character to chat, double-click to make it jump, right-click for its menu.
@@ -110,52 +108,79 @@ Click a character to chat, double-click to make it jump, right-click for its men
 # Part 2: Windows
 ### جزء 2: ويندوز
 
+<div align="center">
+
+<img src="docs/img/home.png" alt="Pixel Pal on Windows" width="80%">
+
+**[⬇ Download for Windows](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal_Setup.exe)** &nbsp;·&nbsp; `PixelPal_Setup.exe` (about 77 MB)
+
+</div>
+
 **Requirements:** Windows 10 or 11, about 250 MB free space. No admin rights needed.
+*المتطلبات: ويندوز 10 أو 11، ومن غير صلاحيات أدمن.*
 
-## Install
+## Install in 5 steps
+### التثبيت في 5 خطوات
 
-1. **[⬇ Download for Windows](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal_Setup.exe)** (`PixelPal_Setup.exe`, about 77 MB).
-2. Double-click the downloaded file.
-3. If Windows shows **"Windows protected your PC"**: click **More info**, then **Run anyway**. This appears because the installer is not signed with a paid certificate, which is normal for small independent apps.
-4. Choose whether to add a **desktop shortcut** and whether Pixel Pal should **open when Windows starts** (off by default).
-5. Click **Install**, then **Finish**. Your character appears on the taskbar and the studio window opens.
+| Step | What to do |
+|:-:|---|
+| **1** | Download **`PixelPal_Setup.exe`** with the button above. |
+| **2** | Double-click the downloaded file. |
+| **3** | If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This is normal for small independent apps that are not signed with a paid certificate. |
+| **4** | Choose a **desktop shortcut** and whether Pixel Pal should **open when Windows starts** (off by default). |
+| **5** | Click **Install**, then **Finish**. Your character appears on the taskbar and the studio window opens. |
 
-> **عربي:** حمّل `PixelPal_Setup.exe` واضغط عليه مرتين. لو ويندوز قال "protected your PC" اضغط **More info** ثم **Run anyway** (الرسالة طبيعية لأن البرنامج مش موقّع بشهادة مدفوعة). اختار اختصار سطح المكتب لو عايز واضغط **Install**.
+> **عربي:** حمّل `PixelPal_Setup.exe` واضغط عليه مرتين. لو ويندوز قال "protected your PC" اضغط **More info** ثم **Run anyway**. اختار الاختصار واضغط **Install**.
 
 ## How it works on Windows
+### بيشتغل إزاي على ويندوز
 
-- The characters walk along the **taskbar** and can sit on top of other windows.
-- Music detection makes them dance when sound plays. Typing speed changes their mood.
-- A **tray icon** lets you hide, show or quit. `Ctrl+Alt+P` hides or shows them from anywhere.
-- You can drop a file on a character to hear what it thinks.
-- They react when you close or open a laptop lid, lock the screen or wake the PC.
-- **Settings → "Open with Windows"** starts Pixel Pal when you sign in.
+<table>
+<tr>
+<td width="50%" align="center"><img src="docs/img/moods.png" alt="Moods"></td>
+<td width="50%" valign="top">
 
-*على ويندوز كل المميزات شغّالة: الشخصيات بتمشي على شريط المهام، بتقعد على النوافذ، بتتفاعل مع الموسيقى وسرعة الكتابة، وفيه أيقونة tray وسحب الملفات وأحداث غطا اللابتوب.*
+- Characters walk along the **taskbar** and can **sit on top of other windows**.
+- **Music detection:** they dance when sound plays.
+- **Typing speed** changes their mood (only counts keys, never records them).
+- A **tray icon** lets you hide, show or quit. `Ctrl+Alt+P` does the same from anywhere.
+- **Drop a file** on a character to hear what it thinks.
+- They react to the laptop **lid**, **lock** and **wake**.
+- **Settings → "Open with Windows"** starts it when you sign in.
 
-## Update
-Download the newer `PixelPal_Setup.exe` and run it. It installs over the old version and **keeps all your data**. The version number is in **Settings → About**; see the [changelog](CHANGELOG.md).
+</td>
+</tr>
+</table>
 
-## Uninstall
-**Settings → Apps → Installed apps → Pixel Pal → Uninstall.** At the end it asks whether to delete your saved data. **No** is the default.
+*على ويندوز كل المميزات شغّالة: المشي على شريط المهام، القعاد على النوافذ، الرقص مع الموسيقى، سرعة الكتابة، أيقونة tray، سحب الملفات وأحداث غطا اللابتوب.*
 
-## Your data and "I uninstalled by mistake"
+## Update, uninstall and your data
 
-Your data lives in `%APPDATA%\PixelPal` (paste it in the File Explorer address bar): `pet_data.json` (settings and characters), `pet_backups` (daily backups) and `pet_error.log` (only if something went wrong). A safe copy without API keys is also kept in `Documents\PixelPal_Backup`.
+| | |
+|---|---|
+| **Update** | Download the newer `PixelPal_Setup.exe` and run it. It installs over the old version and **keeps all your data**. The version is in **Settings → About**; see the [changelog](CHANGELOG.md). |
+| **Uninstall** | **Settings → Apps → Installed apps → Pixel Pal → Uninstall.** At the end it asks whether to delete your saved data. **No** is the default. |
+| **Where is my data?** | `%APPDATA%\PixelPal` (paste it in the File Explorer address bar): `pet_data.json` (settings and characters), `pet_backups` (daily backups), `pet_error.log` (only if something went wrong). A safe copy without API keys is also kept in `Documents\PixelPal_Backup`. |
 
-| What you chose when uninstalling | What happens when you install again |
+| If you chose when uninstalling | What happens when you install again |
 |---|---|
 | **No** (keep my data) | Everything comes back: characters, settings, stats, badges, backups. |
 | **Yes** (delete my data) | The safe copy in `Documents\PixelPal_Backup` is restored on the first start. |
 
 API keys are never saved in the safe copy or in exported files, so enter them again on the **Models** page.
 
-> **عربي:** بياناتك محفوظة برّه البرنامج، فالتحديث وإعادة التثبيت مبيمسحوش حاجة. لو مسحت البرنامج واخترت "لا" كل حاجة ترجع لما تنزّله تاني، ولو اخترت "نعم" بترجع الشخصيات والإعدادات من النسخة الاحتياطية في `Documents\PixelPal_Backup` (من غير مفاتيح API).
+> **عربي:** بياناتك محفوظة برّه البرنامج، فالتحديث وإعادة التثبيت مبيمسحوش حاجة. لو مسحت البرنامج واخترت "لا" كل حاجة ترجع، ولو اخترت "نعم" بترجع الشخصيات والإعدادات من النسخة الاحتياطية (من غير مفاتيح API).
 
 ---
 
 # Part 3: Mac
 ### جزء 3: ماك
+
+<div align="center">
+
+<img src="docs/img/dark_home.png" alt="Pixel Pal on Mac" width="80%">
+
+</div>
 
 **Requirements:** a Mac with macOS. The app is built and tested on **macOS 15**; older versions have not been tested. About 250 MB free space.
 
@@ -165,17 +190,25 @@ You need the file that matches your Mac. Not sure which one? See [Choose your do
 
 **[⬇ Download for Mac (Apple chip)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-apple-silicon.dmg)** → `PixelPal-mac-apple-silicon.dmg` (about 62 MB)
 
-![Pixel Pal on Mac, apple-silicon](docs/demo-mac-apple-silicon.gif)
+<div align="center">
 
-[▶ Watch the full video with voice-over (MP4)](docs/demo-mac-apple-silicon.mp4)
+<img src="docs/demo-mac-apple-silicon.gif" alt="Pixel Pal on Mac (apple-silicon)" width="75%">
+
+**[▶ Watch the full video with voice-over (MP4)](docs/demo-mac-apple-silicon.mp4)**
+
+</div>
 
 ## Option B: Mac with Intel chip
 
 **[⬇ Download for Mac (Intel)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-intel.dmg)** → `PixelPal-mac-intel.dmg` (about 90 MB)
 
-![Pixel Pal on Mac, intel](docs/demo-mac-intel.gif)
+<div align="center">
 
-[▶ Watch the full video with voice-over (MP4)](docs/demo-mac-intel.mp4)
+<img src="docs/demo-mac-intel.gif" alt="Pixel Pal on Mac (intel)" width="75%">
+
+**[▶ Watch the full video with voice-over (MP4)](docs/demo-mac-intel.mp4)**
+
+</div>
 
 ## Install (the same for both)
 
