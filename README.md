@@ -14,6 +14,7 @@ Little human characters walk on your taskbar, chat with you in Egyptian Arabic o
 [![Latest release](https://img.shields.io/github/v/release/pikachu8240/PixelPal?label=version)](https://github.com/pikachu8240/PixelPal/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)
 ![Price](https://img.shields.io/badge/price-free-brightgreen)
+[![Downloads](https://img.shields.io/github/downloads/pikachu8240/PixelPal/total?label=downloads&color=orange)](https://github.com/pikachu8240/PixelPal/releases)
 
 </div>
 
