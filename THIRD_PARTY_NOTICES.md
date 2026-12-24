@@ -5,6 +5,8 @@ project pages for the full texts. Pixel Pal itself is covered by [LICENSE](LICEN
 
 | Component | Used for | License |
 |---|---|---|
+| Readex Pro and Noto Sans Symbols | The font of the program ("PixelPal UI", made from them) | SIL Open Font License 1.1 |
+| Fluent Emoji by Microsoft | Colour icons | MIT |
 | Python | Runs the program | Python Software Foundation License |
 | Tcl/Tk (tkinter) | Windows and widgets | BSD-style (Tcl/Tk license) |
 | Pillow | Images and sprites | HPND (Pillow license) |
@@ -17,5 +19,7 @@ project pages for the full texts. Pixel Pal itself is covered by [LICENSE](LICEN
 | pycaw and comtypes (Windows) | Music and volume detection | MIT |
 | PyInstaller | Builds the program | GPL-2.0 with a special exception for the programs it builds |
 | Inno Setup | Builds the Windows installer | Inno Setup License |
+
+The full licence texts of the font and the icons are installed with the program, in its `assets` folder.
 
 This list is provided for information; check each project for the current license text.

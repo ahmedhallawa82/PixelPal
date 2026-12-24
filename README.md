@@ -4,17 +4,17 @@
 
 # PIXEL PAL
 
-**A pixel-art desktop companion for Windows and Mac.**
+**A cheerful desktop companion for Windows and Mac.**
 Little human characters walk on your taskbar, chat with you in Egyptian Arabic or English, remind you of things and play games with you.
 
-*رفقاء بكسل صغيرة بتتمشى على سطح المكتب، بتتكلم معاك بالمصري أو الإنجليزي، وبتفكّرك وبتلعب معاك.*
+*شخصيات صغيرة بتتمشى على سطح المكتب، بتتكلم معاك بالمصري أو الإنجليزي، وبتفكّرك بمواعيدك وبتلعب معاك.*
 
 ### Created by **Ahmed Hallawa**
 
-[![Latest release](https://img.shields.io/github/v/release/pikachu8240/PixelPal?label=version)](https://github.com/pikachu8240/PixelPal/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/ahmedhallawa82/PixelPal?label=version)](https://github.com/ahmedhallawa82/PixelPal/releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)
 ![Price](https://img.shields.io/badge/price-free-brightgreen)
-[![Downloads](https://img.shields.io/github/downloads/pikachu8240/PixelPal/total?label=downloads&color=orange)](https://github.com/pikachu8240/PixelPal/releases)
+[![Downloads](https://img.shields.io/github/downloads/ahmedhallawa82/PixelPal/total?label=downloads&color=orange)](https://github.com/ahmedhallawa82/PixelPal/releases)
 
 </div>
 
@@ -22,11 +22,11 @@ Little human characters walk on your taskbar, chat with you in Egyptian Arabic o
 
 | Your computer | Download | File |
 |---|---|---|
-| **Windows 10 / 11** | **[⬇ Download for Windows](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal_Setup.exe)** | `PixelPal_Setup.exe` |
-| **Mac with Apple chip** (M1, M2, M3, M4 and newer) | **[⬇ Download for Mac (Apple chip)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-apple-silicon.dmg)** | `PixelPal-mac-apple-silicon.dmg` |
-| **Mac with Intel chip** | **[⬇ Download for Mac (Intel)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-intel.dmg)** | `PixelPal-mac-intel.dmg` |
+| **Windows 10 / 11** | **[⬇ Download for Windows](https://github.com/ahmedhallawa82/PixelPal/releases/latest/download/PixelPal_Setup.exe)** | `PixelPal_Setup.exe` |
+| **Mac with Apple chip** (M1, M2, M3, M4 and newer) | **[⬇ Download for Mac (Apple chip)](https://github.com/ahmedhallawa82/PixelPal/releases/latest/download/PixelPal-mac-apple-silicon.dmg)** | `PixelPal-mac-apple-silicon.dmg` |
+| **Mac with Intel chip** | **[⬇ Download for Mac (Intel)](https://github.com/ahmedhallawa82/PixelPal/releases/latest/download/PixelPal-mac-intel.dmg)** | `PixelPal-mac-intel.dmg` |
 
-Free · no account needed · no admin rights needed on Windows. All files are also on the [Releases page](https://github.com/pikachu8240/PixelPal/releases/latest).
+Free · no account needed · no admin rights needed on Windows. All files are also on the [Releases page](https://github.com/ahmedhallawa82/PixelPal/releases/latest).
 *مجاني · من غير حساب. كل الملفات كمان في صفحة Releases.*
 
 **Not sure which Mac you have?** Click the Apple menu → **About This Mac**. If it says **Chip: Apple …** choose *Apple chip*. If it says **Processor: Intel** choose *Intel*.
@@ -34,9 +34,37 @@ Free · no account needed · no admin rights needed on Windows. All files are al
 
 <div align="center">
 
-**Jump to:** [Part 1: About Pixel Pal](#part-1-about-pixel-pal) · [Part 2: Windows](#part-2-windows) · [Part 3: Mac](#part-3-mac) · [FAQ](#faq) · [License](#license)
+**Jump to:** [What's new](#whats-new-in-12) · [Part 1: About Pixel Pal](#part-1-about-pixel-pal) · [Part 2: Windows](#part-2-windows) · [Part 3: Mac](#part-3-mac) · [FAQ](#faq) · [License](#license)
 
 </div>
+
+---
+
+# What's new in 1.2
+### الجديد في 1.2
+
+<div align="center">
+
+<img src="docs/img/new_look.png" alt="The same characters before and after version 1.2" width="100%">
+
+<img src="docs/new-animation.gif" alt="Walking and waving, before and after" width="70%">
+
+</div>
+
+- **Smoother characters:** soft edges and light, shiny eyes that follow the mouse, and a natural walk.
+- **16 new characters** and a new **Egyptian** group in the gallery, 216 in total.
+- **A cleaner window:** colour icons, one font for Arabic and English, and a Home page that fits small screens.
+- **A new chat window** beside the character, and **ready-made reminders** you add with one click.
+- **Clearer wording:** about 370 Arabic and English lines rewritten.
+- **Fixed on Mac:** in 1.1 the characters did not show on the Mac desktop. If you use a Mac, please update.
+
+*الشخصيات بقت أنعم وعينيها بتتحرك مع الماوس، و16 شخصية جديدة منهم قسم «مصري أصيل»، ونافذة دردشة جديدة، وتذكيرات جاهزة بدوسة واحدة. وعلى الماك اتصلّحت مشكلة إن الشخصيات ماكنتش بتظهر على سطح المكتب، فلو عندك ماك حدّث البرنامج.*
+
+<div align="center">
+<img src="docs/img/egyptian.png" alt="The new characters" width="100%">
+</div>
+
+Everything in the [changelog](CHANGELOG.md). Updating keeps your characters, settings and stats.
 
 ---
 
@@ -47,19 +75,19 @@ Free · no account needed · no admin rights needed on Windows. All files are al
 
 <img src="docs/demo.gif" alt="Pixel Pal tour" width="85%">
 
-**[▶ Watch the full tour with voice-over (MP4)](docs/demo.mp4)** · recorded on Windows 11
+**[▶ Watch the full tour with voice-over (MP4)](docs/demo.mp4)** · recorded on Windows
 
 </div>
 
-Pixel Pal puts small pixel-art people on your desktop. They walk along the taskbar (Windows) or above the Dock (Mac), react to what you are doing, talk to you, remind you of things and play games. A studio window lets you design them, read your day and change every setting. Free for personal use.
-*البرنامج بيحط شخصيات بكسل صغيرة على سطح مكتبك: بتتمشى، بتتفاعل مع اللي بتعمله، بتتكلم معاك، بتفكّرك بمواعيدك وبتلعب معاك. وفيه نافذة تصمّم منها الشخصيات وتظبط كل حاجة.*
+Pixel Pal puts small, friendly people on your desktop. They walk along the taskbar (Windows) or above the Dock (Mac), react to what you are doing, talk to you, remind you of things and play games. A studio window lets you design them, read your day and change every setting. Free for personal use.
+*البرنامج بيحط شخصيات صغيرة على سطح مكتبك: بتتمشى، بتتفاعل مع اللي بتعمله، بتتكلم معاك، بتفكّرك بمواعيدك وبتلعب معاك. وفيه نافذة تصمّم منها الشخصيات وتظبط كل حاجة.*
 
 ## How the project works
 ### البرنامج شغال إزاي
 
 | 1. Characters | 2. Studio window | 3. Your data |
 |---|---|---|
-| Small always-on-top pixel people live on your desktop. They walk, sit, jump, sleep and talk in speech bubbles. | A separate window where you edit characters, open the gallery, set reminders, play games and change settings. | Everything is saved on your own computer, with daily backups. Nothing is uploaded. Internet is used only for weather, Wikipedia answers and the optional AI model. |
+| Small people live on your desktop, on top of other windows. They walk, sit, jump, sleep and talk in speech bubbles. | A separate window where you edit characters, open the gallery, set reminders, play games and change settings. | Everything is saved on your own computer, with daily backups. Nothing is uploaded. Internet is used only for weather, Wikipedia answers and the optional AI model. |
 | *شخصيات فوق سطح المكتب بتتحرك وتتكلم.* | *نافذة التحكم: تعديل الشخصيات والمعرض والتذكيرات والألعاب والإعدادات.* | *كل حاجة محفوظة على جهازك مع نسخ احتياطية يومية.* |
 
 Built with Python and tkinter, packaged as a normal installer for Windows and as a `.dmg` app for Mac. One code base, two platforms. Desktop-only features (music and typing detection, sitting on windows, tray icon) are Windows only; see the [Mac table](#what-works-on-mac-and-what-does-not).
@@ -70,15 +98,15 @@ Built with Python and tkinter, packaged as a normal installer for Windows and as
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="docs/img/home.png" alt="Home"><br><b>Home</b><br>Your characters, what they think you are doing, quick actions.</td>
+<td width="50%" align="center"><img src="docs/img/home.png" alt="Home"><br><b>Home</b><br>Your characters, what they see you doing, quick actions.</td>
 <td width="50%" align="center"><img src="docs/img/chars.png" alt="Characters"><br><b>Character editor</b><br>Hair, beard, clothes, accessories, shoes, age. Undo / Redo.</td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="docs/img/chars_gallery.png" alt="Gallery"><br><b>Gallery of 200 characters</b><br>Add any of them with one click.</td>
+<td width="50%" align="center"><img src="docs/img/chars_gallery.png" alt="Gallery"><br><b>Gallery of 216 characters</b><br>Add any of them with one click.</td>
 <td width="50%" align="center"><img src="docs/img/moods.png" alt="Moods"><br><b>Moods</b><br>They react to working, studying, coding, gaming and late nights. Only the <i>number</i> of key presses is used, never which keys.</td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="docs/img/rem.png" alt="Reminders"><br><b>Reminders</b><br>Water, stretch, eye rest, prayer times, Pomodoro and your own.</td>
+<td width="50%" align="center"><img src="docs/img/rem.png" alt="Reminders"><br><b>Reminders</b><br>Ready-made ones for water, stretching and eye rest, plus prayer times, Pomodoro and your own.</td>
 <td width="50%" align="center"><img src="docs/img/cal.png" alt="Calendar"><br><b>Calendar</b><br>Gregorian and Hijri dates, holidays, your events and a birthday surprise.</td>
 </tr>
 <tr>
@@ -91,7 +119,7 @@ Built with Python and tkinter, packaged as a normal installer for Windows and as
 </tr>
 </table>
 
-*شخصيات قابلة للتعديل، معرض 200 شخصية، مزاج بيتغير حسب شغلك، شات بالمصري والإنجليزي، تذكيرات، تقويم هجري، ألعاب، صفحة موديلز اختيارية، ووضع فاتح وداكن.*
+*شخصيات قابلة للتعديل، معرض 216 شخصية، حالات بتتغير حسب شغلك، دردشة بالمصري والإنجليزي، تذكيرات، تقويم هجري، ألعاب، صفحة موديلز اختيارية، ووضع فاتح وداكن.*
 
 Chat answers come in Egyptian Arabic or English (147+ topics) and you can teach the characters new replies. Switch language any time with the **عربي / English** button.
 
@@ -113,7 +141,7 @@ Click a character to chat, double-click to make it jump, right-click for its men
 
 <img src="docs/img/home.png" alt="Pixel Pal on Windows" width="80%">
 
-**[⬇ Download for Windows](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal_Setup.exe)** &nbsp;·&nbsp; `PixelPal_Setup.exe` (about 77 MB)
+**[⬇ Download for Windows](https://github.com/ahmedhallawa82/PixelPal/releases/latest/download/PixelPal_Setup.exe)** &nbsp;·&nbsp; `PixelPal_Setup.exe` (about 67 MB)
 
 </div>
 
@@ -158,12 +186,12 @@ Click a character to chat, double-click to make it jump, right-click for its men
 ## Arabic screens (right-to-left)
 ### الواجهة بالعربي
 
-The whole studio flips to Arabic with right-to-left layout. These are real screenshots from Windows 11.
+The whole studio flips to Arabic with right-to-left layout. These are real screenshots from Windows.
 
 <table>
 <tr>
 <td width="50%" align="center"><img src="docs/img/ar/home.png" alt="Home in Arabic"><br><b>الرئيسية</b></td>
-<td width="50%" align="center"><img src="docs/img/ar/moods.png" alt="Moods in Arabic"><br><b>المودات</b></td>
+<td width="50%" align="center"><img src="docs/img/ar/moods.png" alt="Moods in Arabic"><br><b>الحالات</b></td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="docs/img/ar/games.png" alt="Games in Arabic"><br><b>الألعاب</b></td>
@@ -195,7 +223,7 @@ API keys are never saved in the safe copy or in exported files, so enter them ag
 
 <div align="center">
 
-<img src="docs/img/dark_home.png" alt="Pixel Pal on Mac" width="80%">
+<img src="docs/img/mac_desktop.png" alt="Characters above the Dock on a Mac" width="80%">
 
 </div>
 
@@ -205,7 +233,7 @@ You need the file that matches your Mac. Not sure which one? See [Choose your do
 
 ## Option A: Mac with Apple chip (M1 / M2 / M3 / M4 and newer)
 
-**[⬇ Download for Mac (Apple chip)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-apple-silicon.dmg)** → `PixelPal-mac-apple-silicon.dmg` (about 62 MB)
+**[⬇ Download for Mac (Apple chip)](https://github.com/ahmedhallawa82/PixelPal/releases/latest/download/PixelPal-mac-apple-silicon.dmg)** → `PixelPal-mac-apple-silicon.dmg` (about 64 MB)
 
 <div align="center">
 
@@ -217,7 +245,7 @@ You need the file that matches your Mac. Not sure which one? See [Choose your do
 
 ## Option B: Mac with Intel chip
 
-**[⬇ Download for Mac (Intel)](https://github.com/pikachu8240/PixelPal/releases/latest/download/PixelPal-mac-intel.dmg)** → `PixelPal-mac-intel.dmg` (about 90 MB)
+**[⬇ Download for Mac (Intel)](https://github.com/ahmedhallawa82/PixelPal/releases/latest/download/PixelPal-mac-intel.dmg)** → `PixelPal-mac-intel.dmg` (about 90 MB)
 
 <div align="center">
 
@@ -231,14 +259,14 @@ You need the file that matches your Mac. Not sure which one? See [Choose your do
 
 1. Open the downloaded `.dmg` file (double-click it in **Downloads**).
 2. In the window that opens, drag **PixelPal** onto the **Applications** folder.
-3. Open **Applications**, then **right-click PixelPal → Open → Open**. Do this the first time only. The app is not signed with a paid Apple certificate, so a normal double-click is blocked by macOS.
-4. If macOS says the app is **"damaged" or "can't be opened"**, open **Terminal** (Spotlight → "Terminal") and run this once, then open the app again:
+3. Open **Applications** and double-click **PixelPal**. macOS blocks it the first time, because the app is not signed with a paid Apple certificate. Click **Done**.
+4. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to PixelPal, then **Open**. You do this once only ([Apple's guide](https://support.apple.com/en-us/102445)).
+   If macOS says the app is **"damaged"**, open **Terminal** (Spotlight → "Terminal"), run this once, then open the app again:
    `xattr -cr /Applications/PixelPal.app`
-   Or: **System Settings → Privacy & Security → scroll down → Open Anyway**.
 5. Your characters appear and the studio window opens. On a Mac they walk **above the Dock**, which is normal.
 6. Optional: **Settings → "Open when I log in"** starts Pixel Pal every time you sign in.
 
-> **عربي:** نزّل الملف المناسب لجهازك (Apple chip أو Intel). افتح الـ `.dmg` واسحب **PixelPal** لمجلد **Applications**. أول مرة بس: كليك يمين على البرنامج ← **Open** ← **Open** (لأن البرنامج مش موقّع بشهادة Apple المدفوعة). لو قال "damaged" شغّل الأمر `xattr -cr /Applications/PixelPal.app` في Terminal مرة واحدة.
+> **عربي:** نزّل الملف المناسب لجهازك (Apple chip أو Intel). افتح الـ `.dmg` واسحب **PixelPal** لمجلد **Applications**. أول مرة بس الماك هيمنعه (لأن البرنامج مش موقّع بشهادة Apple المدفوعة): افتح **System Settings** ← **Privacy & Security** وانزل تحت واضغط **Open Anyway**. لو قال "damaged" شغّل الأمر `xattr -cr /Applications/PixelPal.app` في Terminal مرة واحدة.
 
 ## What works on Mac and what does not
 
@@ -265,8 +293,8 @@ You need the file that matches your Mac. Not sure which one? See [Choose your do
 - **Uninstall:** drag PixelPal to the **Trash**. To also delete the data, remove `~/Library/Application Support/PixelPal`.
 - **Your data:** `~/Library/Application Support/PixelPal` (settings, characters, daily backups). A safe copy without API keys is also kept in `Documents/PixelPal_Backup`, and is restored automatically if you reinstall after deleting the data.
 
-**Tested on:** the automatic self-test passed 30 of 30 checks with 0 failures on both Mac builds. Six checks need a person at the mouse and keyboard (drag, typing, parachute, transparency over a wallpaper) and have not been tested on a real Mac yet.
-*الاختبار الآلي على الماك عدّى 30 من 30 على النوعين.*
+**Tested on:** version 1.2 was installed over 1.1 on both kinds of Mac (macOS 15) and on Windows. The data was kept, and the automatic self-test passed 32 of 32 checks on each. Dragging a character, typing in the chat and the parachute need a person at the mouse and keyboard, and have not been tried by hand on a Mac yet.
+*الاختبار الآلي عدّى 32 من 32 على نوعين الماك وعلى ويندوز.*
 
 ---
 

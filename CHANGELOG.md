@@ -2,6 +2,32 @@
 
 Versions follow `major.minor`. Every change bumps the version (1.1, 1.2, 1.3, ...).
 
+## 1.2 - 2026-12-24
+
+A new look, clearer wording and new characters. Your characters, settings and stats are kept when you update.
+
+### Added
+- 16 new characters (216 in total) and a new gallery group, **Egyptian**: Hamed the mesaharati, Tawfik Pasha, King Tut, Queen Nefer, Abu Zeid from Upper Egypt, Samia from Nubia and more
+- New hats and neckwear: tarboosh, turban, straw hat, shemagh, royal headdresses, antennas, a drum and an ancient Egyptian collar
+- Ready-made reminders: add water, stretching, eye rest, medicine, a family call or bedtime with one click
+- A new chat window beside the character, with message bubbles like a chat app
+- Characters look towards the mouse, blink softly, breathe while standing, and move their mouth with their words
+
+### Changed
+- Characters are drawn with smooth edges, soft light and shiny eyes instead of coarse pixels, with more frames between the steps of a walk
+- Updating from 1.1 switches your characters to the new drawing style. The two older styles are still there in **Appearance → Drawing style**
+- One font for Arabic and English, colour icons, and rounded fields and buttons on every page
+- Home shows a landscape that follows the time of day, gives every character its own place and name, and fits small windows without scrolling
+- About 370 Arabic and English lines rewritten so they read naturally
+- The Mac disk image now contains a shortcut to Applications, so you can drag the app straight onto it
+
+### Fixed
+- **Mac:** the characters, and the flying things in the games, did not show on the desktop. Only their speech bubbles did. They are drawn correctly now
+- After changing pages very quickly, the page you left could stay on top of the new one
+- On a Windows PC without speakers, the error log kept growing
+- English words, numbers and punctuation inside Arabic sentences were drawn in the wrong place on Windows
+- In small windows, the weather and prayer cards on Home were cut off, and the tabs of the character editor were hidden
+
 ## 1.1 - 2026-12-10
 
 First public version. It includes all the work done before it (internal builds v4 to v30).
